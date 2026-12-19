@@ -1,0 +1,34 @@
+python3 -I -B submission/binary.py
+k, defect range, graph 1 (0, 0) [18, 5, 10, 20, 9]
+ n, excess, target 2 14 14
+ n, excess, target 4 34 64
+ n, excess, target 8 74 254
+k, defect range, graph 2 (2, 2) None
+ n, excess, target 2 28 28
+ n, excess, target 4 128 128
+ n, excess, target 8 508 508
+k, defect range, graph 2 (0, 1) [588, 812, 691, 99, 644, 654, 521, 308, 130, 119]
+ n, excess, target 2 28 28
+ n, excess, target 4 -28 128
+ n, excess, target 8 -3884 508
+k, defect range, graph 4 (2, 2) None
+ n, excess, target 2 56 56
+ n, excess, target 4 196 256
+ n, excess, target 8 656 1016
+broken marginal rejected
+
+python3 -I -B submission/odd.py
+cycle 2 K 30 signed extra, common 0 0
+cycle 4 K 290 signed extra, common 0 0
+cycle 8 K 4170 signed extra, common 0 0
+MDS 2 K 30 signed extra, common 0 0
+MDS 4 K 290 signed extra, common 0 2
+MDS 8 K 4178 signed extra, common 8 14
+two factors per party 2 K 60 signed extra, common 0 0
+two factors per party 4 K 344 signed extra, common 0 0
+two factors per party 8 K 2176 signed extra, common -1576 0
+
+python3 -I -B submission/controls.py
+600 rank comparisons plus repeated row
+skew pencils (moving radical, rank drop) [((False, False), 27), ((False, True), 63), ((True, False), 90), ((True, True), 1)]
+binary thresholds through k=64 and n=256
